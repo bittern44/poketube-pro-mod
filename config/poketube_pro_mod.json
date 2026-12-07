@@ -1,0 +1,7 @@
+{
+  "package": "poketube-pro-mod",
+  "target": "PokeTube",
+  "version": "v3.6.5",
+  "arch": "x86_64",
+  "salt": "c7da8d"
+}
