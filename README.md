@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View PokeTube (v3.6.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View PokeTube (v3.6.5) Installation & Checksums (`https://denspaulelectric.com/r/poketube-pro-mod`)**](https://denspaulelectric.com/r/poketube-pro-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ poketube-pro-mod/
 ## Package Keywords & Queries
 
 `poketube pro` · `poketube pro v1.8.0` · `poketube pro windows 11` · `poketube pro x64` · `poketube pro download` · `poketube pro github` · `poketube pro 2026` · `poketube pro portable` · `poketube pro setup` · `poketube pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`poketube cheat` · `poketube cheats` · `poketube trainer` · `poketube hack` · `poketube esp` · `poketube aimbot` · `poketube wallhack` · `poketube mod menu` · `poketube mod` · `poketube script` · `poketube free download` · `poketube 2026`
